@@ -1,0 +1,699 @@
+.row {
+  margin-right: 0;
+  margin-left: 0;
+}
+
+
+:root{
+--one:white;
+--two:black;
+--three:red;
+--four:rgb(0, 98, 255);
+--five:grey;
+--six:#007bff;
+
+}
+*{
+    margin: 0;
+    padding: 0;
+    font-family: "Open Sans", sans-serif;
+}
+.navbar-brand{
+    font-size: 35px;
+}
+.navbar-nav{
+    font-size:25px;
+}
+.dropdown-item{
+     font-size:20px;
+}
+.nav-link:hover{
+    color:var(--four);
+}
+.dropdown-item:hover{
+    color:var(--four);
+}
+.nav-item:hover .nav-link{
+    color:var(--four);
+}
+.facebook a{
+    color:var(--two);
+    font-size: large;
+}
+.facebook a:hover{
+    color: var(--four);
+}
+.carousel{
+    width: 100%;
+    height: 100%;
+}
+.kk{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+
+
+.sec-one{
+    width: 100%;
+    height:700px;
+    background:linear-gradient(rgba(0,0,0,0.7),rgba(0,0,0,0.7)), url(https://themewagon.github.io/finances/images/hero_2.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    margin-top: 40px;
+}
+.head{
+    font-size: 33px;
+    font-weight: 700;
+    color: var(--one);
+    margin-bottom: 10px;
+}
+.para{
+     font-size: 22px;
+     color: var(--one);
+     opacity: 0.8;
+     margin-bottom:40px;
+}
+.kk{
+    width: 100%;
+    margin-top:150px;
+}
+.back{
+    width: 90%;
+    margin: auto 5%;
+}
+
+
+
+.about{
+    margin-bottom: 100px;
+}
+.info{
+    font-size: 30px;
+    font-weight: 700;
+    color: var(--four);
+}
+.appn{
+     font-size: 27px;
+     font-weight: 700;
+     color: var(--four);
+}
+.para2{
+    font-size: 20px;
+    color: var(--five);
+}
+.para3{
+    font-size:1.1rem;
+    color: var(--five);
+}
+.para4{
+    font-size:1.1rem;
+    color: var(--five);
+}
+.river img{
+    width: 70px;
+}
+.bottom{
+    margin-bottom: 80px;
+}
+
+
+.back1{
+    width: 100%;
+    height: 270px;
+    background: url(https://themewagon.github.io/finances/images/person_1.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.media{
+    width: 45px;
+    height: 100%;
+    background: var(--six);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transition: .8s all ease;
+    display: none; 
+}
+.team:hover .media{
+    display: flex; 
+}
+.back2{
+    width: 100%;
+    height: 270px;
+    background: url(https://themewagon.github.io/finances/images/person_2.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.back3{
+    width: 100%;
+    height: 270px;
+    background: url(https://themewagon.github.io/finances/images/person_3.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+
+
+
+.search{
+    font-size: 20px;
+     font-weight: 900;
+    display: none;
+}
+.photo{
+    margin-bottom: 22px;
+}
+.img-1{
+    width: 100%;
+    height:200px;
+    box-sizing: border-box;
+    background:url(https://themewagon.github.io/finances/images/img_1.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+.img-1:hover{
+    background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)),url(https://themewagon.github.io/finances/images/img_1.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+.photo:hover .search{
+    transition: .5s;
+   display: flex;
+}
+.img-2{
+    width: 100%;
+    height:200px;
+    box-sizing: border-box;
+    background:url(https://themewagon.github.io/finances/images/img_2.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+.img-2:hover{
+    background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)),url(https://themewagon.github.io/finances/images/img_2.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+.img-3{
+    width: 100%;
+    height:200px;
+    box-sizing: border-box;
+    background:url(https://themewagon.github.io/finances/images/img_3.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+.img-3:hover{
+    background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)),url(https://themewagon.github.io/finances/images/img_3.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+.img-4{
+    width: 100%;
+    height:200px;
+    box-sizing: border-box;
+    background:url(https://themewagon.github.io/finances/images/img_4.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+.img-4:hover{
+    background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)),url(https://themewagon.github.io/finances/images/img_4.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+.img-5{
+    width: 100%;
+    height:200px;
+    box-sizing: border-box;
+    background:url(https://themewagon.github.io/finances/images/img_5.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+.img-5:hover{
+    background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)),url(https://themewagon.github.io/finances/images/img_5.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+.img-6{
+    width: 100%;
+    height:200px;
+    box-sizing: border-box;
+    background:url(https://themewagon.github.io/finances/images/img_1.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+.img-6:hover{
+    background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)),url(https://themewagon.github.io/finances/images/img_1.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+.img-7{
+    width: 100%;
+    height:200px;
+    box-sizing: border-box;
+    background:url(https://themewagon.github.io/finances/images/img_2.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+.img-7:hover{
+    background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)),url(https://themewagon.github.io/finances/images/img_2.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+.img-8{
+    width: 100%;
+    height:200px;
+    box-sizing: border-box;
+    background:url(https://themewagon.github.io/finances/images/img_3.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+.img-8:hover{
+    background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)),url(https://themewagon.github.io/finances/images/img_3.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+.img-9{
+    width: 100%;
+    height:200px;
+    box-sizing: border-box;
+    background:url(https://themewagon.github.io/finances/images/img_4.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+.img-9:hover{
+    background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)),url(https://themewagon.github.io/finances/images/img_4.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+.img-10{
+    width: 100%;
+    height:200px;
+    box-sizing: border-box;
+    background:url(https://themewagon.github.io/finances/images/img_5.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+.img-10:hover{
+    background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)),url(https://themewagon.github.io/finances/images/img_5.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+.img-11{
+    width: 100%;
+    height:200px;
+    box-sizing: border-box;
+    background:url(https://themewagon.github.io/finances/images/img_1.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+.img-11:hover{
+    background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)),url(https://themewagon.github.io/finances/images/img_1.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+.img-12{
+    width: 100%;
+    height:200px;
+    box-sizing: border-box;
+    background:url(https://themewagon.github.io/finances/images/img_2.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+.img-12:hover{
+    background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)),url(https://themewagon.github.io/finances/images/img_2.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+
+
+
+
+
+.slide1{
+    width: 100%;
+    height: 200px;
+     background:url(https://themewagon.github.io/finances/images/img_1.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    /* margin-bottom:50px; */
+}
+.slide2{
+    width: 100%;
+    height: 200px;
+     background:url(https://themewagon.github.io/finances/images/img_2.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+.slide3{
+    width: 100%;
+    height: 200px;
+     background:url(https://themewagon.github.io/finances/images/img_3.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+.carosel-img{
+    margin-bottom: 30px;
+    height: 200px;
+}
+
+.arow{
+    width: 120px;
+    height: 60px;
+    padding:0 20px;
+    background-color: var(--four);
+    border-radius: 10px;
+    position:relative;
+    left:92px;
+    top:-310px;
+}
+.left{
+    font-size: 25px;
+    font-weight: 700;
+    color: var(--one);
+}
+.cap{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.services img{
+    width: 70px;
+}
+.carousel-item{
+    transition:0.9s;
+} 
+.logo{
+    font-weight: 900;
+}
+
+
+
+.round-img{
+    width: 3.3rem;
+    height: 3.3rem;
+}
+.smith{
+    gap: 30px;;
+}
+.name{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: var(--five);
+}
+
+
+
+
+
+.dolar{
+    font-size: 3rem;
+    color: var(--four);
+}
+.sky{
+    width: 100%;
+    margin-bottom: 55px;
+}
+.far{
+    margin-top: 40px;
+    margin-bottom: 70px;
+}
+.set{
+    width: 4rem;
+    height: 4rem;
+    margin-top: 20px;
+}
+.bank{
+    width: 5rem;
+    color: var(--four);
+    display: flex;
+    justify-content: center;
+    margin-right: 30px;
+}
+.loan{
+    width: 72%;
+}
+.point{
+    font-size: 18px;
+   
+}
+.subscribe::placeholder{
+    color: var(--five);
+    font-family: italic;
+}
+.mm{
+    opacity: 65%;
+}
+.mm:hover{ 
+  opacity: 0.9;
+}
+
+
+
+/* ==========Media Query=========== */
+
+
+@media (min-width:576px){
+    .back{
+    width: 80%;
+    margin: auto 10%;
+}
+.river img{
+    width: 110px;
+}
+.back1, .back2, .back3{
+    height: 400px;
+}
+.services img{
+    width: 100px;
+}
+.slide1, .slide2, .slide3{
+    width: 100%;
+    height: 300px;
+}
+.arow{
+    width: 120px;
+    height: 60px;
+    padding:0 20px;
+    background-color: var(--four);
+    border-radius: 10px;
+    position:relative;
+    left:200px;
+    top:-260px;
+}
+.appn{
+     font-size: 30px;
+     font-weight: 700;
+     color: var(--four);
+}
+}
+
+
+
+
+@media (min-width:768px){
+    .back{
+    width:70%;
+    margin: auto 15%;
+}
+.river img{
+    width: 70px;
+}
+.about{
+    margin-top: 80px;
+}
+.us{
+    width: 60%;
+    margin: auto 20%;
+}
+.back1, .back2, .back3{
+    height: 320px;
+}
+.services img{
+    width: 85px;
+}
+.arow{
+    left:270px;
+    top:-233px;
+}
+.basic{
+    width: 48%;
+}
+.input{
+    width: 48%;
+}
+.foot-one{
+    width:25% ;
+}
+.foot-two{
+    width: 15%;
+}
+.foot-three{
+    width: 15%;
+}
+.foot-four{
+    width: 25%;
+}
+}
+
+
+
+
+
+@media (min-width:992px){
+    .head{
+        font-size: 4rem;
+    }
+   .abc{
+    padding: 10px 0;
+   }
+    .back1, .back2, .back3{
+    height: 280px;
+}
+.services img{
+    width: 70px;
+}
+.arow{
+    left:290px;
+    top:-225px;
+}
+.info{
+    font-size: 40px;
+    font-weight: 700;
+    color: var(--four);
+}
+.appn{
+     font-size: 40px;
+     font-weight: 700;
+     color: var(--four);
+}
+.para4{
+    font-size:1.5rem;
+    color: var(--five);
+}
+.customers{
+    width:80%;
+    margin: auto 10%;
+}
+.basic{
+    width: 31%;
+}
+.loan{
+    width: 80%;
+}
+}
+
+
+
+
+
+@media (min-width:1200px){
+
+ .navbar-nav{
+ font-size:16px;
+}
+ .navbar-nav a{
+    margin-right: 15px;
+ }
+.dropdown-item{
+     font-size:15px;
+}
+.aa{
+    width: 40%;
+    margin-left: 90px;
+}
+.bb{
+    width: 20%;
+    margin-left: 80px;
+}
+.facebook{
+    width: 10%;
+    margin-left: 200px;
+    margin-top: 13px;
+}
+.services img{
+    width: 90px;
+}
+.arow{
+    left:360px;
+    top:-215px;
+}
+.customers{
+    width:70%;
+    margin: auto 15%;
+}
+.updown{
+    padding: 70px 0;
+}
+}
+
+
+
+
+@media (min-width:1400px){
+     .back{
+    width:60%;
+    margin: auto 20%;
+}
+.abc{
+    width: 88%;
+    margin: auto 6%;
+}
+.arow{
+    left:430px;
+    top:-215px;
+}
+.customers{
+    width:60%;
+    margin: auto 20%;
+}
+.aa{
+    width: 40%;
+    margin-left: 100px;
+}
+.bb{
+    width: 20%;
+    margin-left: 270px;
+}
+.facebook{
+    margin-left: 220px;
+    margin-top: 13px;
+}
+
+
+}
